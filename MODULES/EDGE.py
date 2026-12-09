@@ -2978,7 +2978,7 @@ class Red_Obs(TTS_Obs):
                 x = self.spectra[specKey]['wl'] ** (-1)
 
                 #Define the valid range (3-8 (micron)^-1)
-                UVrange = np.where((x > 1) & (x < 8))
+                UVrange = np.where((x > 3) & (x < 8))
 
                 # If the range does contain some points in the right wavelength range, calculate the new extinction law there
                 if len(UVrange[0]) != 0:
